@@ -10,10 +10,8 @@ It’s designed to be easy to use with no complicated setup — just download an
 
 ## How to Run
 1. Go to the **[Releases](../../releases)** section of this GitHub repository.
-2. Download the latest release `.zip` file.
-3. Extract the `.zip` file to a folder.
-4. Open the `dist` folder.
-5. Run `isopack-x64.exe`.
+2. Download the latest release `.exe` file.
+3. Run `isopack-x64.exe`.
 
 ## Requirements
 - Windows 64-bit
